@@ -13,7 +13,7 @@ export const MobileBottomNav: React.FC = () => {
   const items: { route: RouteType; label: string; icon: React.ReactNode; badge?: number }[] = [
     { route: 'dashboard', label: 'Home', icon: <Home className="w-5 h-5" /> },
     { route: 'discover', label: 'Discover', icon: <Compass className="w-5 h-5" /> },
-    { route: 'messages', label: 'Messages', icon: <MessageSquare className="w-5 h-5" />, badge: totalUnreadMessages },
+    { route: 'zatchat', label: 'Chat', icon: <MessageSquare className="w-5 h-5" />, badge: totalUnreadMessages },
     { route: 'profile', label: 'Profile', icon: <User className="w-5 h-5" /> },
   ];
 

@@ -32,6 +32,7 @@ export const Sidebar: React.FC = () => {
     { route: 'discover', label: 'Activities', icon: <Target className="w-5 h-5 text-milo-orange" /> },
     { route: 'my-events', label: 'My Plans', icon: <Calendar className="w-5 h-5" /> },
     { route: 'community', label: 'Groups', icon: <Users className="w-5 h-5" /> },
+    { route: 'zatchat', label: 'Chat', icon: <MessageSquare className="w-5 h-5 text-emerald-500" /> },
     { route: 'messages', label: 'Connections', icon: <Heart className="w-5 h-5 text-rose-500" />, badge: totalUnreadMessages },
     { route: 'profile', label: 'Profile', icon: <User className="w-5 h-5" /> },
   ];
