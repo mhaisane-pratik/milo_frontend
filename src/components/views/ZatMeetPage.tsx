@@ -268,7 +268,7 @@ export const ZatMeetPage: React.FC = () => {
     setMeetings((prev) => [created, ...prev]);
     setNewMeetTitle('');
     setShowSchedule(false);
-    addToast('ZatMeet call scheduled in temporary DB!', 'success');
+    addToast('MILO Meet call scheduled!', 'success');
   };
 
   const toggleScreenShare = async () => {
@@ -341,7 +341,7 @@ export const ZatMeetPage: React.FC = () => {
           <div className="max-w-3xl space-y-4 relative z-10">
             <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-bold uppercase tracking-wider">
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              ZatMeet Video Rooms • Temp DB
+              MILO Meet • HD Video Rooms
             </span>
             <h1 className="text-3xl sm:text-4xl font-black tracking-tight">
               HD Video Calls &amp; Meetup Syncs
@@ -375,7 +375,7 @@ export const ZatMeetPage: React.FC = () => {
           <div>
             <h2 className="text-lg font-black text-slate-900">Join with a Meeting ID</h2>
             <p className="text-xs font-semibold text-slate-500">
-              Paste a ZatMeet code or room ID shared by your group host.
+              Paste a MILO Meet code or room ID shared by your group host.
             </p>
           </div>
           <form onSubmit={handleJoinByCode} className="flex gap-2 w-full md:w-auto">
@@ -447,7 +447,7 @@ export const ZatMeetPage: React.FC = () => {
               className="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-2xl border border-slate-200"
             >
               <div className="flex items-center justify-between">
-                <h3 className="font-black text-lg text-slate-900">Schedule ZatMeet Call</h3>
+                <h3 className="font-black text-lg text-slate-900">Schedule MILO Meet</h3>
                 <button type="button" onClick={() => setShowSchedule(false)}>
                   <X className="w-5 h-5 text-slate-500" />
                 </button>
@@ -534,7 +534,7 @@ export const ZatMeetPage: React.FC = () => {
           <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
-                ZatMeet Pre-Join Check
+                MILO Meet Pre-Join Check
               </span>
               <h2 className="text-2xl font-black text-slate-900">{roomTitle}</h2>
               <p className="text-xs font-semibold text-slate-400">Room ID: {roomId}</p>
@@ -820,7 +820,7 @@ export const ZatMeetPage: React.FC = () => {
           onClick={() => {
             stopAllMedia();
             setStage('lobby');
-            addToast('Left ZatMeet video call', 'info');
+            addToast('Left MILO Meet video call', 'info');
           }}
           className="px-5 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 font-bold text-sm inline-flex items-center gap-2 ml-2"
         >

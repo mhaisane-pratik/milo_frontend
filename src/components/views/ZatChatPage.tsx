@@ -281,7 +281,7 @@ export const ZatChatPage: React.FC = () => {
       isOnline: true,
       lastSeen: 'Online',
       unreadCount: 0,
-      lastMessage: 'Start chatting on ZatChat!',
+      lastMessage: 'Start chatting on MILO Chat!',
       lastMessageTime: 'Now',
       messages: [],
     };
@@ -303,7 +303,7 @@ export const ZatChatPage: React.FC = () => {
       members: ['You', ...selectedMembers],
       isPinned: true,
       unreadCount: 0,
-      lastMessage: 'Group created in ZatChat',
+      lastMessage: 'Group created in MILO Chat',
       lastMessageTime: 'Now',
       messages: [
         {
@@ -325,7 +325,7 @@ export const ZatChatPage: React.FC = () => {
     setNewGroupName('');
     setSelectedMembers([]);
     setShowCreateGroup(false);
-    addToast('ZatChat group created!', 'success');
+    addToast('MILO Chat group created!', 'success');
   };
 
   const handleForwardToRoom = (targetRoomId: string) => {
@@ -366,7 +366,7 @@ export const ZatChatPage: React.FC = () => {
     setDb(fresh);
     setSelectedRoomId(fresh.rooms[0].id);
     setShowSettings(false);
-    addToast('Temporary ZatChat database reset!', 'info');
+    addToast('MILO Chat data reset!', 'info');
   };
 
   return (
@@ -397,9 +397,9 @@ export const ZatChatPage: React.FC = () => {
             </div>
             <div>
               <div className="flex items-center gap-1.5">
-                <h2 className="text-lg font-black tracking-tight">ZatChat</h2>
+                <h2 className="text-lg font-black tracking-tight">MILO Chat</h2>
                 <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
-                  Temp DB
+                  Live
                 </span>
               </div>
               <p className="text-[11px] text-slate-400 font-semibold">MILO Real-time Messenger</p>
@@ -614,7 +614,7 @@ export const ZatChatPage: React.FC = () => {
               <div className="flex justify-center">
                 <span className="px-3.5 py-1 rounded-full text-[11px] font-bold bg-black/10 dark:bg-white/10 backdrop-blur-sm text-slate-700 dark:text-slate-200 flex items-center gap-1.5">
                   <Sparkles className="w-3 h-3 text-emerald-500" />
-                  ZatChat Temporary Storage • Messages stay in your browser
+                  MILO Chat • End-to-End Community Messaging
                 </span>
               </div>
 
@@ -846,7 +846,7 @@ export const ZatChatPage: React.FC = () => {
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="bg-white dark:bg-slate-900 rounded-3xl max-w-sm w-full p-5 space-y-4 shadow-2xl border border-slate-200 dark:border-slate-800">
             <div className="flex items-center justify-between">
-              <h3 className="font-black text-lg">Start ZatChat</h3>
+              <h3 className="font-black text-lg">Start MILO Chat</h3>
               <button onClick={() => setShowNewChat(false)}>
                 <X className="w-5 h-5" />
               </button>
@@ -879,7 +879,7 @@ export const ZatChatPage: React.FC = () => {
             className="bg-white dark:bg-slate-900 rounded-3xl max-w-sm w-full p-5 space-y-4 shadow-2xl border border-slate-200 dark:border-slate-800"
           >
             <div className="flex items-center justify-between">
-              <h3 className="font-black text-lg">Create ZatChat Group</h3>
+              <h3 className="font-black text-lg">Create MILO Group</h3>
               <button type="button" onClick={() => setShowCreateGroup(false)}>
                 <X className="w-5 h-5" />
               </button>
@@ -957,7 +957,7 @@ export const ZatChatPage: React.FC = () => {
         <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="bg-white dark:bg-slate-900 rounded-3xl max-w-md w-full p-6 space-y-5 shadow-2xl border border-slate-200 dark:border-slate-800">
             <div className="flex items-center justify-between">
-              <h3 className="font-black text-lg">ZatChat Settings</h3>
+              <h3 className="font-black text-lg">MILO Chat Settings</h3>
               <button onClick={() => setShowSettings(false)}>
                 <X className="w-5 h-5" />
               </button>
