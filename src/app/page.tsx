@@ -16,6 +16,7 @@ import { ActivityDetailsPage } from '@/components/views/ActivityDetailsPage';
 import { MyEventsPage } from '@/components/views/MyEventsPage';
 import { MessagesPage } from '@/components/views/MessagesPage';
 import { ZatChatPage } from '@/components/views/ZatChatPage';
+import { ZatMeetPage } from '@/components/views/ZatMeetPage';
 import { CommunityPage } from '@/components/views/CommunityPage';
 import { ProfilePage } from '@/components/views/ProfilePage';
 import { SettingsPage } from '@/components/views/SettingsPage';
@@ -60,6 +61,7 @@ export default function Home() {
                 {activeRoute === 'my-events' && <MyEventsPage />}
                 {activeRoute === 'messages' && <MessagesPage />}
                 {activeRoute === 'zatchat' && <ZatChatPage />}
+                {activeRoute === 'zatmeet' && <ZatMeetPage />}
                 {activeRoute === 'community' && <CommunityPage />}
                 {activeRoute === 'profile' && <ProfilePage />}
                 {activeRoute === 'settings' && <SettingsPage />}

@@ -9,6 +9,7 @@ export type RouteType =
   | 'my-events' 
   | 'messages'
   | 'zatchat'
+  | 'zatmeet'
   | 'community' 
   | 'profile' 
   | 'settings'

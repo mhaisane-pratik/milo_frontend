@@ -17,7 +17,8 @@ import {
   Target,
   Flag,
   Megaphone,
-  Heart
+  Heart,
+  Video
 } from 'lucide-react';
 
 export const Sidebar: React.FC = () => {
@@ -33,6 +34,7 @@ export const Sidebar: React.FC = () => {
     { route: 'my-events', label: 'My Plans', icon: <Calendar className="w-5 h-5" /> },
     { route: 'community', label: 'Groups', icon: <Users className="w-5 h-5" /> },
     { route: 'zatchat', label: 'Chat', icon: <MessageSquare className="w-5 h-5 text-emerald-500" /> },
+    { route: 'zatmeet', label: 'Meet', icon: <Video className="w-5 h-5 text-indigo-500" /> },
     { route: 'messages', label: 'Connections', icon: <Heart className="w-5 h-5 text-rose-500" />, badge: totalUnreadMessages },
     { route: 'profile', label: 'Profile', icon: <User className="w-5 h-5" /> },
   ];
